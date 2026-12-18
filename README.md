@@ -61,8 +61,10 @@ SIRH en SaaS (planification et gestion RH) · socle data au service de 6 départ
 - **Performance :** pipelines dbt optimisés (-40 % de temps d'exécution)
 - **Industrialisation :** workflow Git complet (Pull Requests, code review, CI/CD) pour fiabiliser les déploiements dbt
 - **Fiabilité :** investigation d'anomalies dbt / Snowflake (rapprochement d'IDs Chargebee/Salesforce, fuseaux horaires), unification de la vision Produit / Chargebee / Salesforce
+- **Revenu & facturation :** contrôles MRR et modèles de facturation repris pour les clôtures Finance
 - **Gouvernance :** conventions de nommage, documentation des modèles, exposures
 - **Self-BI :** self-service Looker adopté par 50+ utilisateurs actifs, time-to-insight réduit de plusieurs jours à quelques heures
+- **IA :** best practices IA de l'équipe et agents Claude Code pour le travail data du quotidien
 - **Accompagnement métier :** open office pour accompagner les départements moins autonomes sur leurs données
 
 **IKEA · Supply Chain Analyst** *(janv. 2022 – fév. 2024 · Nice)*
@@ -82,6 +84,13 @@ SIRH en SaaS (planification et gestion RH) · socle data au service de 6 départ
 
 | Projet | Description |
 |---|---|
+| **Facturation : Fiabilisation** *(2026)* | Une seule définition de chaque notion de facturation pour la Finance : calculs dans dbt, Looker n'affiche plus que ce que dbt calcule |
+| **Cockpit Ops : Self-service** *(2026)* | Champs Jira des Ops exposés dans Looker, cockpit construit par les Ops eux-mêmes |
+| **KPI produit : Migration** *(2026)* | Bascule des KPI produit sur le nouveau service de KPI avant l'arrêt de l'ancien |
+| **KPI OKR 2027** *(2026)* | Une règle de calcul validée par KPI, indicateurs dans dbt, suivi mensuel dans Looker |
+| **Dashboards Sales : Refonte** *(2026)* | Dashboards de suivi commercial refaits avec les AE et les BDR, au fil de leurs retours |
+| **Budget 2027 : New MRR par effort d'acquisition** *(2026)* | New MRR Newbiz découpé par marketing, AE et BDR pour les projections de la Finance |
+| **Revenue Controls : Reliability** *(2026)* | Contrôles du revenu (MRR, New MRR, Lost MRR) qui pointent de vraies erreurs |
 | **Refonte de la pipeline dbt** *(2026)* | Réorganisation structurelle, centralisation des calculs, alignement Looker |
 | **Best practices IA** *(2026)* | Automatisation et harmonisation des méthodes de l'équipe Data |
 | **Matrice d'allocation AE** *(2026)* | Allocation des leads via reverse ETL, basée sur la performance réelle |
